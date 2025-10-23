@@ -1,0 +1,59 @@
+# ----------- GLOBAL IGNORES -----------
+
+# Virtual environments (Python/Node/etc.)
+venv/
+.venv/
+env/
+ENV/
+
+# Environment files (critical: do NOT commit secrets)
+.env
+*.env
+*.env.*
+
+# Ignore Python cache globally
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node global ignores (frontend already has its own, this is for safety)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build / Dist output (in case created at root level)
+dist/
+build/
+tmp/
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE folders (shared across project)
+.vscode/
+.idea/
+*.sublime-workspace
+*.code-workspace
+
+# Coverage / Test results
+coverage/
+*.lcov
+
+# Docker files
+docker-compose.override.yml
+
+# ----------- PROJECT LEVEL (CATCH-ALL) -----------
+
+# Ignore CSVs or other data files accidentally put at root
+*.csv
+*.sqlite
+*.db
+
+# Package manager locks (if you want to keep them only per app)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
